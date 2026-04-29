@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SeatWise Student</title><link rel="stylesheet" href="../css/styles.css">
+</head><body>
+<header class="top"><div class="brand"><img src="../assets/images/seatwise-logo.png"><span>SeatWise Student</span></div><div class="navlinks"><button class="btn secondary" onclick="loadBookings()">My Booking</button><button class="btn secondary" onclick="scrollToForm()">Book Seat</button></div></header>
+<main class="wrap">
+<section class="hero">
+ <div class="hero-card"><span class="badge green">Student Portal</span><h1>Find. Reserve. Study.</h1><p>Pelajar boleh tempah seat, pilih library, masa, zon dan submit booking. Data booking akan dihantar ke backend admin Netlify.</p><button class="btn" onclick="scrollToForm()">Book a Seat Now</button></div>
+ <div class="hero-img"><img src="../assets/images/hero-campus.png" alt="SeatWise campus"></div>
+</section>
+<div style="height:24px"></div>
+<section class="grid two">
+ <form id="bookingForm" class="card" onsubmit="createBooking(event)">
+  <span class="kicker">New Booking</span><h2>Book Study Seat</h2>
+  <div class="grid two">
+    <div><label class="label">Student Name</label><input class="input" name="studentName" required placeholder="Nama pelajar"></div>
+    <div><label class="label">Student Email</label><input class="input" name="studentEmail" type="email" required placeholder="student@ukm.edu.my"></div>
+    <div><label class="label">Library</label><select class="select" name="library" id="librarySelect"></select></div>
+    <div><label class="label">Zone</label><select class="select" name="zone" id="zoneSelect"></select></div>
+    <div><label class="label">Date</label><input class="input" name="date" id="dateInput" type="date" required></div>
+    <div><label class="label">Time</label><select class="select" name="time"><option>09:00 - 11:00</option><option>11:00 - 13:00</option><option>14:00 - 16:00</option><option>16:00 - 18:00</option><option>20:00 - 22:00</option></select></div>
+    <div><label class="label">Seat Type</label><select class="select" name="seatType"><option>Individual Seat</option><option>Group Table</option><option>Power Plug Seat</option><option>Computer Seat</option></select></div>
+    <div><label class="label">No. of People</label><input class="input" name="people" type="number" min="1" max="8" value="1"></div>
+  </div>
+  <div style="height:12px"></div><label class="label">Notes</label><textarea name="notes" rows="3" placeholder="Optional note"></textarea>
+  <div style="height:18px"></div><button class="btn" type="submit">Confirm Booking</button>
+ </form>
+ <section class="card"><span class="kicker">Your Latest Bookings</span><h2>My Booking</h2><div id="studentBookings" class="list"><p class="muted">Loading...</p></div></section>
+</section>
+</main>
+<script <script src="../js/shared.js"></script><script src="../js/student.js"></script>
+</body></html>

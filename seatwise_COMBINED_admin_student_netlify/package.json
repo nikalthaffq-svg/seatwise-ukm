@@ -1,0 +1,11 @@
+{
+  "name": "seatwise-admin-backend-netlify",
+  "version": "1.0.0",
+  "description": "SeatWise Admin Portal with Netlify Functions and Blobs shared booking storage",
+  "scripts": {
+    "build": "echo \"SeatWise admin ready\""
+  },
+  "dependencies": {
+    "@netlify/blobs": "^9.1.0"
+  }
+}

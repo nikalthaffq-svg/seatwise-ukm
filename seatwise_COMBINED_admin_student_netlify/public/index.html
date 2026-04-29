@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SeatWise Admin</title><link rel="stylesheet" href="css/styles.css">
+</head><body>
+<header class="top"><div class="brand"><img src="assets/images/seatwise-logo.png"><span>SeatWise Admin</span></div><div class="navlinks"><a class="btn secondary" href="/student/">Student Portal</a><button class="btn secondary" onclick="loadAdmin()">Refresh</button><button class="btn danger" onclick="resetData()">Reset Demo Data</button></div></header>
+<main class="wrap">
+<section class="hero">
+ <div class="hero-card"><span class="badge">Admin Portal + Backend</span><h1>Student bookings appear here.</h1><p>Deploy admin zip first. This admin app includes Netlify Function backend and Netlify Blobs storage. Student site sends booking data to this backend.</p><div class="small">Student API URL: <code id="apiUrl"></code></div></div>
+ <div class="hero-img"><img src="assets/images/app-mockup.png" alt="SeatWise app"></div>
+</section>
+<div style="height:24px"></div>
+<section class="grid four" id="metrics"></section>
+<div style="height:24px"></div>
+<section class="grid two">
+ <div class="card"><span class="kicker">Live Bookings</span><h2>Booking List</h2><div id="bookingList" class="list"><p class="muted">Loading...</p></div></div>
+ <div class="card"><span class="kicker">Utilization</span><h2>Space Overview</h2><div id="libraryBars"></div></div>
+</section>
+<div style="height:24px"></div>
+<section class="card table-wrap"><span class="kicker">All Data</span><h2>Admin Table</h2><table><thead><tr><th>ID</th><th>Student</th><th>Email</th><th>Library</th><th>Date</th><th>Time</th><th>Status</th></tr></thead><tbody id="bookingTable"></tbody></table></section>
+</main>
+<script src="js/shared.js"></script><script src="js/admin.js"></script>
+</body></html>
